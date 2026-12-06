@@ -1,8 +1,8 @@
-import type { ReactNode } from "react"
+import type { ComponentProps, ReactNode } from "react"
 import { ChevronDown, Plus, X } from "lucide-react"
 import { cn } from "@/lib/utils"
 
-type FilterChipProps = {
+type FilterChipProps = Omit<ComponentProps<"button">, "value" | "children"> & {
   label: string
   /** Current value, shown in ink after the label ("Owner: Rhea"). */
   value?: ReactNode
@@ -12,19 +12,20 @@ type FilterChipProps = {
    * `active` an applied filter: accent tint + ✕ to remove
    */
   variant?: "add" | "solid" | "active"
-  onClick?: () => void
   onRemove?: () => void
-  className?: string
 }
 
 const base = "inline-flex h-7 items-center gap-1.5 rounded-[7px] border px-2.5 text-[12.5px] font-medium whitespace-nowrap transition-colors"
 
-/** h-28 radius 7 filter chip. */
-export function FilterChip({ label, value, variant = "solid", onClick, onRemove, className }: FilterChipProps) {
+/**
+ * h-28 radius 7 filter chip. Extra props and `ref` go to the main button, so it can be a Radix trigger
+ * (`<DropdownMenuTrigger asChild><FilterChip … /></DropdownMenuTrigger>`) while the ✕ stays separate.
+ */
+export function FilterChip({ label, value, variant = "solid", onRemove, className, ...buttonProps }: FilterChipProps) {
   if (variant === "active") {
     return (
       <span className={cn(base, "gap-0 border-accent-line bg-accent-soft pr-1 text-accent-text", className)}>
-        <button type="button" onClick={onClick} className="inline-flex h-full items-center gap-1 rounded-l-[7px] pr-1.5">
+        <button type="button" {...buttonProps} className="inline-flex h-full items-center gap-1 rounded-l-[7px] pr-1.5">
           {label}
           {value != null && <span className="font-medium text-ink">{value}</span>}
         </button>
@@ -43,7 +44,7 @@ export function FilterChip({ label, value, variant = "solid", onClick, onRemove,
   return (
     <button
       type="button"
-      onClick={onClick}
+      {...buttonProps}
       className={cn(
         base,
         "text-ink-2 hover:bg-hover hover:text-ink",

@@ -64,6 +64,8 @@ export const statusTone: Record<string, Tone> = {
   Yes: "green", Maybe: "amber", No: "red",
   // risk
   High: "red", Medium: "amber", Low: "grey",
+  // buying roles
+  Blocker: "amber",
   // misc
   Strong: "green", Selected: "accent", "Always on": "green",
 };
