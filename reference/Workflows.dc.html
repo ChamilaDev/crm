@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Workflows — Keel</title>
+<link rel="stylesheet" href="./keel.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>body{margin:0}</style>
+</helmet>
+<div class="kl app {{themeClass}}" style="min-height: 1000px">
+<dc-import name="Sidebar" theme="{{themeName}}" active="workflows" hint-size="240px,1000px"></dc-import>
+<div class="panel">
+<header class="top">
+<button class="icb" aria-label="Toggle sidebar"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h18v18H3zM9 3v18"/></svg></button>
+<div class="crumb"><span>Insight</span><span class="sep">/</span><span>Workflows</span><span class="sep">/</span><b>Hand off won deals</b></div>
+<div class="grow"></div>
+<div class="search"><svg class="i s14" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 19a8 8 0 1 0 0-16 8 8 0 0 0 0 16zM21 21l-4.3-4.3"/></svg><span class="grow">Search or jump to…</span><span class="kbd">⌘</span><span class="kbd">K</span></div>
+<button class="icb" aria-label="Switch theme"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+<button class="icb" aria-label="Notifications"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 9 3 9H3s3-2 3-9M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg><span class="dot-n"></span></button>
+</header>
+<div class="row sp" style="height: 56px; padding: 0 20px; border-bottom: 1px solid var(--line); flex: none">
+<div class="row" style="gap: 12px"><span class="fic ac"><svg class="i s14" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3a3 3 0 1 0 0 6 3 3 0 0 0 0-6zM18 15a3 3 0 1 0 0 6 3 3 0 0 0 0-6zM6 9v3a3 3 0 0 0 3 3h6"/></svg></span><div><p class="md">Hand off won deals to Customer Success</p><p class="xs m3">Edited 2h ago by Rhea · v7</p></div></div>
+<div class="tabs" style="border: 0; gap: 18px"><span class="on" style="padding: 17px 0">Editor</span><span style="padding: 17px 0">Runs <span class="ct num">1,204</span></span><span style="padding: 17px 0">Settings</span></div>
+<div class="row"><span class="row sm m2" style="gap: 8px; margin-right: 8px"><span class="sw on"></span>Active</span><button class="btn btn-sec sm"><svg class="i s12" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4l14 8-14 8z"/></svg>Test run</button><button class="btn btn-pri sm">Publish</button></div>
+</div>
+<main style="display: grid; grid-template-columns: minmax(0, 1fr) 330px; flex: 1; min-height: 0">
+<section style="position: relative; overflow: hidden; background: var(--sunken); background-image: radial-gradient(var(--line-2) 1px, transparent 1px); background-size: 20px 20px">
+<div class="row" style="position: absolute; left: 16px; top: 16px; gap: 6px">
+<div class="row card" style="padding: 4px; gap: 2px; box-shadow: var(--shadow)"><button class="icb" style="width: 28px; height: 28px"><svg class="i s14" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button><span class="xs num m2" style="padding: 0 4px">100%</span><button class="icb" style="width: 28px; height: 28px"><svg class="i s14" viewBox="0 0 24 24"><path d="M5 12h14"/></svg></button></div>
+<div class="row card" style="padding: 6px 10px; gap: 14px; box-shadow: var(--shadow)"><span class="xs m2"><b class="num" style="color: var(--ink)">1,204</b> runs</span><span class="xs m2"><b class="num pos">99.2%</b> success</span><span class="xs m2"><b class="num" style="color: var(--ink)">6</b> this week</span></div>
+</div>
+<svg width="100%" height="900" style="position: absolute; inset: 0" aria-hidden="true">
+<g fill="none" stroke="var(--line-2)" stroke-width="1.5">
+<path d="M410 152 V 196"/><path d="M410 276 V 320"/>
+<path d="M410 400 V 424 Q410 436 398 436 H 222 Q210 436 210 448 V 480"/>
+<path d="M410 400 V 424 Q410 436 422 436 H 598 Q610 436 610 448 V 480"/>
+<path d="M210 560 V 604"/><path d="M610 560 V 604"/><path d="M610 684 V 728"/>
+</g>
+<g fill="var(--panel)" stroke="var(--line-2)" stroke-width="1.5"><circle cx="410" cy="174" r="4"/><circle cx="410" cy="298" r="4"/><circle cx="210" cy="582" r="4"/><circle cx="610" cy="582" r="4"/><circle cx="610" cy="706" r="4"/></g>
+</svg>
+<span class="tag g" style="position: absolute; left: 270px; top: 425px">Yes</span>
+<span class="tag o" style="position: absolute; left: 520px; top: 425px; background: var(--panel)">No</span>
+
+<div class="card" style="position: absolute; left: 280px; top: 72px; width: 260px; padding: 12px 14px; box-shadow: var(--shadow)">
+<div class="row"><span class="fic g" style="width: 24px; height: 24px; border-radius: 7px"><svg class="i s12" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L3 14h9l-1 8 10-12h-9z"/></svg></span><span class="cap" style="color: var(--green)">Trigger</span><span class="grow"></span><span class="m3"><svg class="i s14" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 13a1 1 0 1 0 0-2 1 1 0 0 0 0 2zM19 13a1 1 0 1 0 0-2 1 1 0 0 0 0 2zM5 13a1 1 0 1 0 0-2 1 1 0 0 0 0 2z"/></svg></span></div>
+<p class="sm md" style="margin-top: 8px">Deal stage changes to <span class="tag g" style="height: 20px"><i></i>Won</span></p><p class="xs m3" style="margin-top: 2px">Pipeline: New business</p>
+</div>
+<div class="card" style="position: absolute; left: 280px; top: 196px; width: 260px; padding: 12px 14px; box-shadow: var(--shadow)">
+<div class="row"><span class="fic bl" style="width: 24px; height: 24px; border-radius: 7px"><svg class="i s12" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg></span><span class="cap">Action</span></div>
+<p class="sm md" style="margin-top: 8px">Create onboarding project</p><p class="xs m3" style="margin-top: 2px">Enterprise template · 14 tasks</p>
+</div>
+<div class="card" style="position: absolute; left: 280px; top: 320px; width: 260px; padding: 12px 14px; box-shadow: var(--shadow-pop); border-color: var(--accent); outline: 3px solid var(--accent-soft)">
+<div class="row"><span class="fic a" style="width: 24px; height: 24px; border-radius: 7px"><svg class="i s12" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3v12M18 9a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM6 21a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM18 9a9 9 0 0 1-9 9"/></svg></span><span class="cap">Condition</span><span class="grow"></span><span class="tag ac" style="height: 18px; font-size: 10.5px">Selected</span></div>
+<p class="sm md" style="margin-top: 8px">Deal value is greater than <span class="num">$50,000</span></p><p class="xs m3" style="margin-top: 2px">62% of runs take the Yes path</p>
+</div>
+<div class="card" style="position: absolute; left: 90px; top: 480px; width: 240px; padding: 12px 14px; box-shadow: var(--shadow)">
+<div class="row"><span class="fic v" style="width: 24px; height: 24px; border-radius: 7px"><svg class="i s12" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 21a8 8 0 0 0-16 0M12 13a5 5 0 1 0 0-10 5 5 0 0 0 0 10z"/></svg></span><span class="cap">Action</span></div>
+<p class="sm md" style="margin-top: 8px">Assign a CSM by round robin</p><p class="xs m3" style="margin-top: 2px">Enterprise CS team · 4 people</p>
+</div>
+<div class="card" style="position: absolute; left: 90px; top: 604px; width: 240px; padding: 12px 14px; box-shadow: var(--shadow)">
+<div class="row"><span class="logo" style="background: #4a154b; width: 24px; height: 24px; border-radius: 7px"><svg class="i s12" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h16M4 15h16M10 3L8 21M16 3l-2 18"/></svg></span><span class="cap">Slack</span></div>
+<p class="sm md" style="margin-top: 8px">Post to #wins</p><p class="xs m3" style="margin-top: 2px">“[Deal] closed by [Owner] 🎉”</p>
+</div>
+<div class="card" style="position: absolute; left: 490px; top: 480px; width: 240px; padding: 12px 14px; box-shadow: var(--shadow)">
+<div class="row"><span class="fic bl" style="width: 24px; height: 24px; border-radius: 7px"><svg class="i s12" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zM22 6l-10 7L2 6"/></svg></span><span class="cap">Email</span></div>
+<p class="sm md" style="margin-top: 8px">Start “Welcome to Loomhaus”</p><p class="xs m3" style="margin-top: 2px">Sequence · 4 emails over 14 days</p>
+</div>
+<div class="card" style="position: absolute; left: 490px; top: 604px; width: 240px; padding: 12px 14px; box-shadow: var(--shadow)">
+<div class="row"><span class="fic" style="width: 24px; height: 24px; border-radius: 7px"><svg class="i s12" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20zM12 6v6l4 2"/></svg></span><span class="cap">Wait</span></div>
+<p class="sm md" style="margin-top: 8px">Wait 3 business days</p>
+</div>
+<div class="card" style="position: absolute; left: 490px; top: 728px; width: 240px; padding: 12px 14px; box-shadow: var(--shadow)">
+<div class="row"><span class="fic g" style="width: 24px; height: 24px; border-radius: 7px"><svg class="i s12" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 11l3 3 8-8M20 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></span><span class="cap">Task</span></div>
+<p class="sm md" style="margin-top: 8px">Create task: kickoff call</p><p class="xs m3" style="margin-top: 2px">Deal owner · due in 2 days</p>
+</div>
+<button class="row" style="position: absolute; left: 196px; top: 708px; width: 28px; height: 28px; border-radius: 8px; justify-content: center; border: 1px dashed var(--line-2); background: var(--panel); color: var(--ink-3)"><svg class="i s14" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+<div class="ai" style="position: absolute; left: 16px; bottom: 16px; width: 300px; padding: 12px 14px; box-shadow: var(--shadow-pop)">
+<div class="row"><span class="aimark" style="width: 20px; height: 20px; border-radius: 6px"><svg class="i s12" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9zM19 3v4M21 5h-4"/></svg></span><span class="sm md">Describe a change</span></div>
+<div class="inp ph" style="margin-top: 10px; height: 34px; font-size: 13px; box-shadow: none">e.g. “Also notify the account’s CSM by email”</div>
+</div>
+</section>
+<aside style="border-left: 1px solid var(--line); display: flex; flex-direction: column; background: var(--panel)">
+<div class="row sp" style="height: 52px; padding: 0 12px 0 20px; border-bottom: 1px solid var(--line)"><div class="row"><span class="fic a" style="width: 24px; height: 24px; border-radius: 7px"><svg class="i s12" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3v12M18 9a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM6 21a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM18 9a9 9 0 0 1-9 9"/></svg></span><span class="md">Condition</span></div><div class="row" style="gap: 2px"><button class="icb"><svg class="i s14" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 9h12v12H9zM5 15H3V3h12v2"/></svg></button><button class="icb"><svg class="i s14" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"/></svg></button></div></div>
+<div style="padding: 20px; display: flex; flex-direction: column; gap: 16px">
+<label class="col" style="gap: 6px"><span class="sm md">Step name</span><span class="inp">Large deal?</span></label>
+<div class="col" style="gap: 8px"><span class="sm md">Continue on “Yes” when</span>
+<div class="well" style="padding: 12px; display: flex; flex-direction: column; gap: 8px">
+<span class="inp" style="height: 32px; font-size: 13px"><svg class="i s14" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h4v16H4zM10 4h4v10h-4zM16 4h4v6h-4z"/></svg>Deal · Value<span class="grow"></span><svg class="i s12" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span>
+<span class="inp" style="height: 32px; font-size: 13px">is greater than<span class="grow"></span><svg class="i s12" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span>
+<span class="inp focus num" style="height: 32px; font-size: 13px">$ 50,000</span>
+</div>
+<button class="btn btn-ghost sm" style="justify-content: flex-start; width: fit-content"><svg class="i s14" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Add condition</button>
+</div>
+<div class="hr"></div>
+<div class="col" style="gap: 10px"><span class="sm md">Last 30 days</span>
+<div class="row sp sm"><span class="row" style="gap: 8px"><span class="lg"><i style="background: var(--green)"></i></span>Yes path</span><span class="num md">74 runs</span></div>
+<div class="row sp sm"><span class="row" style="gap: 8px"><span class="lg"><i style="background: var(--ink-4)"></i></span>No path</span><span class="num md">45 runs</span></div>
+<div class="sbar" style="height: 8px"><i style="flex: 74; background: var(--green)"></i><i style="flex: 45; background: var(--ink-4)"></i></div>
+</div>
+<div class="hr"></div>
+<div class="col" style="gap: 8px"><span class="sm md">Recent runs</span>
+<div class="row sm" style="height: 32px"><span class="fic g" style="width: 20px; height: 20px; border-radius: 6px"><svg class="i s12" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span><span class="grow">Quillon Robotics · $36K</span><span class="xs m3">No · 9:41</span></div>
+<div class="row sm" style="height: 32px"><span class="fic g" style="width: 20px; height: 20px; border-radius: 6px"><svg class="i s12" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span><span class="grow">Granite Legal · $58K</span><span class="xs m3">Yes · Dec 3</span></div>
+<div class="row sm" style="height: 32px"><span class="fic g" style="width: 20px; height: 20px; border-radius: 6px"><svg class="i s12" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span><span class="grow">Harbor &amp; Vine · $31K</span><span class="xs m3">No · Dec 1</span></div>
+<div class="row sm" style="height: 32px"><span class="fic r" style="width: 20px; height: 20px; border-radius: 6px"><svg class="i s12" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"/></svg></span><span class="grow">Elmstead · $72K</span><span class="xs neg">Slack auth expired</span></div>
+</div>
+</div>
+</aside>
+</main>
+
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"theme":{"editor":"enum","options":["light","dark"],"default":"light"},"$preview":{"width":1440,"height":1000}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const t = this.props.theme === 'dark' ? 'dark' : 'light';
+    return { themeName: t, themeClass: t === 'dark' ? 'dark' : '' };
+  }
+}
+</script>
+</body>
+</html>

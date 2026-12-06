@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Home — Keel</title>
+<link rel="stylesheet" href="./keel.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>body{margin:0}</style>
+</helmet>
+<div class="kl app {{themeClass}}" style="min-height: 1680px">
+<dc-import name="Sidebar" theme="{{themeName}}" active="home" hint-size="240px,1680px"></dc-import>
+<div class="panel">
+<header class="top">
+<button class="icb" aria-label="Toggle sidebar"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h18v18H3zM9 3v18"/></svg></button>
+<div class="crumb"><span>Rhea’s workspace</span><span class="sep">/</span><b>Home</b></div>
+<div class="grow"></div>
+<div class="search"><svg class="i s14" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 19a8 8 0 1 0 0-16 8 8 0 0 0 0 16zM21 21l-4.3-4.3"/></svg><span class="grow">Search or jump to…</span><span class="kbd">⌘</span><span class="kbd">K</span></div>
+<button class="icb" aria-label="Switch theme"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+<button class="icb" aria-label="Notifications"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 9 3 9H3s3-2 3-9M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg><span class="dot-n"></span></button>
+</header>
+<main class="body">
+<div class="phead">
+<div>
+<p class="sm m3">Sunday, 6 December</p>
+<h1 style="margin-top: 2px">Good morning, Rhea</h1>
+<p class="m2" style="margin-top: 4px">4 meetings, 9 tasks due and 3 deals that have gone quiet. Here’s where to start.</p>
+</div>
+<div class="row wrap">
+<div class="seg"><span>Week</span><span>Month</span><span class="on">Quarter</span></div>
+<button class="btn btn-sec"><svg class="i s14" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3zM14 3h7v7h-7zM14 14h7v7h-7zM3 14h7v7H3z"/></svg>Customise</button>
+<button class="btn btn-pri"><svg class="i s14" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>New deal</button>
+</div>
+</div>
+
+<section class="ai" style="padding: 16px 18px">
+<div class="row sp wrap" style="gap: 12px">
+<div class="row"><span class="aimark"><svg class="i s14" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9zM19 3v4M21 5h-4"/></svg></span><h2>Morning brief</h2><span class="tag ac" style="height: 20px; font-size: 11px">Updated 7:02</span></div>
+<div class="row"><button class="btn btn-ghost sm"><svg class="i s14" viewBox="0 0 24 24" aria-hidden="true"><path d="M23 4v6h-6M1 20v-6h6M3.5 9a9 9 0 0 1 14.8-3.4L23 10M1 14l4.7 4.4A9 9 0 0 0 20.5 15"/></svg>Regenerate</button><button class="btn btn-ghost sm">Open in Keel AI<svg class="i s14" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-top: 14px">
+<div class="well" style="padding: 12px 14px">
+<div class="row"><span class="tag r"><i></i>At risk</span><span class="xs m3">Brightwell Health · $186K</span></div>
+<p class="sm" style="margin-top: 8px">Daniel Osei hasn’t replied in <b>9 days</b> and legal review is still open. A short call usually unblocks this stage.</p>
+<div class="row" style="margin-top: 10px"><button class="btn btn-sec sm"><svg class="i s14" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zM22 6l-10 7L2 6"/></svg>Draft follow-up</button><button class="btn btn-ghost sm">Snooze</button></div>
+</div>
+<div class="well" style="padding: 12px 14px">
+<div class="row"><span class="tag g"><i></i>Opportunity</span><span class="xs m3">Atlas Studio · renewal</span></div>
+<p class="sm" style="margin-top: 8px">Seat usage hit <b>97%</b> this month. Hana asked about adding the motion team, which is a likely 40-seat upsell.</p>
+<div class="row" style="margin-top: 10px"><button class="btn btn-sec sm"><svg class="i s14" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Create upsell deal</button><button class="btn btn-ghost sm">Dismiss</button></div>
+</div>
+<div class="well" style="padding: 12px 14px">
+<div class="row"><span class="tag bl"><i></i>Prep</span><span class="xs m3">10:30 · Pinecrest University</span></div>
+<p class="sm" style="margin-top: 8px">Amara will bring their CIO. Last call notes flag <b>SSO and data residency</b> as the open questions.</p>
+<div class="row" style="margin-top: 10px"><button class="btn btn-sec sm"><svg class="i s14" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9zM14 3v6h6M8 13h8M8 17h5"/></svg>Open prep notes</button><button class="btn btn-ghost sm">Join call</button></div>
+</div>
+</div>
+</section>
+
+<section class="kpis">
+<div><p class="lbl">Open pipeline</p><p class="big num" style="margin-top: 6px">$2.84M</p><p class="sm" style="margin-top: 2px"><span class="delta pos"><svg class="i s12" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>12.4%</span> <span class="m3">vs last quarter</span></p></div>
+<div><p class="lbl">Won this quarter</p><p class="big num" style="margin-top: 6px">$612K</p><div class="row" style="margin-top: 8px"><div class="bar grow"><i style="width: 68%; background: var(--accent)"></i></div><span class="xs m3 num">68% of $900K</span></div></div>
+<div><p class="lbl">Win rate</p><p class="big num" style="margin-top: 6px">31.2%</p><p class="sm" style="margin-top: 2px"><span class="delta pos"><svg class="i s12" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>3.1 pts</span> <span class="m3">vs last quarter</span></p></div>
+<div><p class="lbl">Avg. sales cycle</p><p class="big num" style="margin-top: 6px">38 days</p><p class="sm" style="margin-top: 2px"><span class="delta pos"><svg class="i s12" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg>4 days</span> <span class="m3">faster</span></p></div>
+</section>
+
+<div style="display: grid; grid-template-columns: minmax(0, 1.75fr) minmax(0, 1fr); gap: 16px">
+<section class="card">
+<div class="card-h">
+<div><h2>Revenue won</h2><p class="sm m3">Weekly, last 13 weeks</p></div>
+<div class="row"><span class="lg"><i style="background: var(--accent)"></i>This quarter</span><span class="lg"><i style="background: var(--ink-4)"></i>Last quarter</span></div>
+</div>
+<div class="card-b">
+<div class="row" style="gap: 24px; margin-bottom: 8px"><p><span class="big num">$889K</span> <span class="delta pos" style="margin-left: 4px"><svg class="i s12" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>31%</span></p></div>
+<svg viewBox="0 0 720 236" width="100%" role="img" aria-label="chart" style="display:block"><line class="grid-l" x1="44" x2="708" y1="206.0" y2="206.0"/><text class="ax" x="34" y="210.0" text-anchor="end">$0K</text><line class="grid-l" x1="44" x2="708" y1="141.3" y2="141.3"/><text class="ax" x="34" y="145.3" text-anchor="end">$40K</text><line class="grid-l" x1="44" x2="708" y1="76.7" y2="76.7"/><text class="ax" x="34" y="80.7" text-anchor="end">$80K</text><line class="grid-l" x1="44" x2="708" y1="12.0" y2="12.0"/><text class="ax" x="34" y="16.0" text-anchor="end">$120K</text><text class="ax" x="44.0" y="230" text-anchor="middle">Sep 7</text><text class="ax" x="154.7" y="230" text-anchor="middle">Sep 21</text><text class="ax" x="265.3" y="230" text-anchor="middle">Oct 5</text><text class="ax" x="376.0" y="230" text-anchor="middle">Oct 19</text><text class="ax" x="486.7" y="230" text-anchor="middle">Nov 2</text><text class="ax" x="597.3" y="230" text-anchor="middle">Nov 16</text><text class="ax" x="708.0" y="230" text-anchor="middle">Nov 30</text><path class="ln-b" d="M44.0,157.5 C71.7,157.5 71.7,139.7 99.3,139.7 C127.0,139.7 127.0,142.9 154.7,142.9 C182.3,142.9 182.3,133.2 210.0,133.2 C237.7,133.2 237.7,125.2 265.3,125.2 C293.0,125.2 293.0,128.4 320.7,128.4 C348.3,128.4 348.3,117.1 376.0,117.1 C403.7,117.1 403.7,121.9 431.3,121.9 C459.0,121.9 459.0,109.0 486.7,109.0 C514.3,109.0 514.3,112.2 542.0,112.2 C569.7,112.2 569.7,104.1 597.3,104.1 C625.0,104.1 625.0,99.3 652.7,99.3 C680.3,99.3 680.3,92.8 708.0,92.8"/><defs><linearGradient id="g72013" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="var(--accent)" stop-opacity=".18"/><stop offset="1" stop-color="var(--accent)" stop-opacity="0"/></linearGradient></defs><path d="M44.0,144.6 C71.7,144.6 71.7,121.9 99.3,121.9 C127.0,121.9 127.0,134.9 154.7,134.9 C182.3,134.9 182.3,107.4 210.0,107.4 C237.7,107.4 237.7,113.9 265.3,113.9 C293.0,113.9 293.0,89.6 320.7,89.6 C348.3,89.6 348.3,126.8 376.0,126.8 C403.7,126.8 403.7,76.7 431.3,76.7 C459.0,76.7 459.0,96.1 486.7,96.1 C514.3,96.1 514.3,58.9 542.0,58.9 C569.7,58.9 569.7,81.5 597.3,81.5 C625.0,81.5 625.0,50.8 652.7,50.8 C680.3,50.8 680.3,37.9 708.0,37.9 L708.0,206 L44.0,206 Z" fill="url(#g72013)"/><path class="ln-a" d="M44.0,144.6 C71.7,144.6 71.7,121.9 99.3,121.9 C127.0,121.9 127.0,134.9 154.7,134.9 C182.3,134.9 182.3,107.4 210.0,107.4 C237.7,107.4 237.7,113.9 265.3,113.9 C293.0,113.9 293.0,89.6 320.7,89.6 C348.3,89.6 348.3,126.8 376.0,126.8 C403.7,126.8 403.7,76.7 431.3,76.7 C459.0,76.7 459.0,96.1 486.7,96.1 C514.3,96.1 514.3,58.9 542.0,58.9 C569.7,58.9 569.7,81.5 597.3,81.5 C625.0,81.5 625.0,50.8 652.7,50.8 C680.3,50.8 680.3,37.9 708.0,37.9"/><circle cx="708.0" cy="37.9" r="4" fill="var(--panel)" stroke="var(--accent)" stroke-width="2"/></svg>
+</div>
+</section>
+<section class="card">
+<div class="card-h"><div><h2>Pipeline by stage</h2><p class="sm m3">84 open deals</p></div><button class="icb" aria-label="More"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 13a1 1 0 1 0 0-2 1 1 0 0 0 0 2zM19 13a1 1 0 1 0 0-2 1 1 0 0 0 0 2zM5 13a1 1 0 1 0 0-2 1 1 0 0 0 0 2z"/></svg></button></div>
+<div class="card-b col" style="gap: 14px; padding-top: 18px">
+<div><div class="row sp sm"><span class="md">Lead</span><span class="m2 num">22 · $412K</span></div><div class="bar" style="margin-top: 6px; height: 8px"><i style="width: 100%; background: var(--m6)"></i></div></div>
+<div><div class="row sp sm"><span class="md">Qualified</span><span class="m2 num">19 · $538K</span></div><div class="bar" style="margin-top: 6px; height: 8px"><i style="width: 84%; background: var(--m2)"></i></div></div>
+<div><div class="row sp sm"><span class="md">Demo</span><span class="m2 num">16 · $604K</span></div><div class="bar" style="margin-top: 6px; height: 8px"><i style="width: 70%; background: var(--violet)"></i></div></div>
+<div><div class="row sp sm"><span class="md">Proposal</span><span class="m2 num">15 · $741K</span></div><div class="bar" style="margin-top: 6px; height: 8px"><i style="width: 55%; background: var(--m4)"></i></div></div>
+<div><div class="row sp sm"><span class="md">Negotiation</span><span class="m2 num">12 · $545K</span></div><div class="bar" style="margin-top: 6px; height: 8px"><i style="width: 40%; background: var(--accent)"></i></div></div>
+<div class="hr"></div>
+<div class="row sp sm"><span class="m2">Weighted forecast</span><span class="b num">$1.06M</span></div>
+<div class="row sp sm"><span class="m2">Stage conversion, lead → won</span><span class="b num">11.8%</span></div>
+</div>
+</section>
+</div>
+
+<div style="display: grid; grid-template-columns: minmax(0, 1.75fr) minmax(0, 1fr); gap: 16px">
+<section class="card" style="overflow: hidden">
+<div class="card-h" style="padding-bottom: 12px"><div><h2>Deals that need attention</h2><p class="sm m3">No activity in 7+ days, or close date this month</p></div><a class="btn btn-ghost sm" href="Deals.dc.html">View pipeline<svg class="i s14" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+<table class="tbl">
+<thead><tr><th>Deal</th><th>Stage</th><th class="r">Value</th><th>Last touch</th><th>Close</th><th>Owner</th></tr></thead>
+<tbody>
+<tr><td><div class="row"><span class="logo" style="background: #0f9f6e">B</span><div><p class="md">Enterprise rollout</p><p class="xs m3">Brightwell Health</p></div></div></td><td><span class="tag ac"><i></i>Negotiation</span></td><td class="r num">$186,000</td><td><span class="neg sm md">9 days ago</span></td><td class="sm m2">Dec 19</td><td><span class="av c5">RK</span></td></tr>
+<tr><td><div class="row"><span class="logo" style="background: #166534">P</span><div><p class="md">Campus licence</p><p class="xs m3">Pinecrest University</p></div></div></td><td><span class="tag a"><i></i>Proposal</span></td><td class="r num">$210,000</td><td class="sm m2">Today</td><td class="sm m2">Dec 31</td><td><span class="av c5">RK</span></td></tr>
+<tr><td><div class="row"><span class="logo" style="background: #0369a1">T</span><div><p class="md">Security review</p><p class="xs m3">Tidewater Energy</p></div></div></td><td><span class="tag a"><i></i>Proposal</span></td><td class="r num">$120,000</td><td><span class="neg sm md">12 days ago</span></td><td class="sm m2">Dec 22</td><td><span class="av c2">LF</span></td></tr>
+<tr><td><div class="row"><span class="logo" style="background: #e8590c">A</span><div><p class="md">Renewal + 40 seats</p><p class="xs m3">Atlas Studio</p></div></div></td><td><span class="tag ac"><i></i>Negotiation</span></td><td class="r num">$64,000</td><td class="sm m2">2 days ago</td><td class="sm m2">Dec 15</td><td><span class="av c7">AT</span></td></tr>
+<tr><td><div class="row"><span class="logo" style="background: #b45309">S</span><div><p class="md">Multi-property</p><p class="xs m3">Solace Hotels</p></div></div></td><td><span class="tag v"><i></i>Demo</span></td><td class="r num">$78,000</td><td><span class="sm md" style="color: var(--amber)">8 days ago</span></td><td class="sm m2">Jan 9</td><td><span class="av c6">NB</span></td></tr>
+</tbody>
+</table>
+</section>
+<section class="card">
+<div class="card-h"><div><h2>Today</h2><p class="sm m3">4 meetings · 2h 45m</p></div><a class="btn btn-ghost sm" href="Meetings.dc.html">Calendar<svg class="i s14" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+<div class="card-b col" style="gap: 8px">
+<div class="row" style="gap: 12px; padding: 10px 12px; border-radius: 10px; background: var(--accent-soft); border: 1px solid var(--accent-line)"><div style="width: 3px; align-self: stretch; border-radius: 2px; background: var(--accent)"></div><div class="grow"><p class="sm md">Pinecrest · CIO deep-dive</p><p class="xs m2">10:30 – 11:15 · Google Meet</p></div><button class="btn btn-pri sm"><svg class="i s14" viewBox="0 0 24 24" aria-hidden="true"><path d="M23 7l-7 5 7 5zM3 5h11a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z"/></svg>Join</button></div>
+<div class="row" style="gap: 12px; padding: 10px 12px; border-radius: 10px; border: 1px solid var(--line)"><div style="width: 3px; align-self: stretch; border-radius: 2px; background: var(--m3)"></div><div class="grow"><p class="sm md">Atlas Studio · renewal terms</p><p class="xs m2">12:00 – 12:30 · Zoom</p></div><div class="stack"><span class="av s c4">HS</span><span class="av s c7">AT</span></div></div>
+<div class="row" style="gap: 12px; padding: 10px 12px; border-radius: 10px; border: 1px solid var(--line)"><div style="width: 3px; align-self: stretch; border-radius: 2px; background: var(--m4)"></div><div class="grow"><p class="sm md">Pipeline review</p><p class="xs m2">14:00 – 15:00 · Sales room</p></div><div class="stack"><span class="av s c3">SO</span><span class="av s c2">LF</span><span class="av s c4">MR</span></div></div>
+<div class="row" style="gap: 12px; padding: 10px 12px; border-radius: 10px; border: 1px solid var(--line)"><div style="width: 3px; align-self: stretch; border-radius: 2px; background: var(--m5)"></div><div class="grow"><p class="sm md">Solace Hotels · demo</p><p class="xs m2">16:30 – 17:00 · Teams</p></div><div class="stack"><span class="av s c6">NB</span></div></div>
+</div>
+</section>
+</div>
+
+<div style="display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px">
+<section class="card">
+<div class="card-h"><div><h2>My tasks</h2><p class="sm m3">9 due today · 2 overdue</p></div><a class="btn btn-ghost sm" href="Tasks.dc.html">All tasks<svg class="i s14" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+<div class="card-b col" style="gap: 2px; padding-top: 10px">
+<div class="row" style="gap: 10px; height: 40px"><span class="cb"></span><span class="sm grow">Send revised order form to Daniel Osei</span><span class="tag r" style="height: 20px; font-size: 11px">Overdue</span></div>
+<div class="row" style="gap: 10px; height: 40px"><span class="cb"></span><span class="sm grow">Confirm SSO requirements with Pinecrest IT</span><span class="xs m3">Today</span></div>
+<div class="row" style="gap: 10px; height: 40px"><span class="cb"></span><span class="sm grow">Book exec sponsor intro: Tidewater</span><span class="xs m3">Today</span></div>
+<div class="row" style="gap: 10px; height: 40px"><span class="cb on"><svg class="i s12" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span><span class="sm grow m3" style="text-decoration: line-through">Log notes from Quillon kickoff</span><span class="xs m3">Done</span></div>
+<div class="row" style="gap: 10px; height: 40px"><span class="cb"></span><span class="sm grow">Share pricing for 40 extra seats with Hana</span><span class="xs m3">Tomorrow</span></div>
+</div>
+</section>
+<section class="card">
+<div class="card-h"><div><h2>Team this quarter</h2><p class="sm m3">Won revenue against quota</p></div><div class="seg"><span class="on">Revenue</span><span>Activity</span></div></div>
+<div class="card-b col" style="gap: 12px; padding-top: 16px">
+<div class="row" style="gap: 12px"><span class="av c5">RK</span><span class="sm md" style="width: 110px">Rhea Kapoor</span><div class="bar grow" style="height: 8px"><i style="width: 82%; background: var(--accent)"></i></div><span class="sm num" style="width: 64px; text-align: right">$164K</span></div>
+<div class="row" style="gap: 12px"><span class="av c3">SO</span><span class="sm md" style="width: 110px">Sam Okoro</span><div class="bar grow" style="height: 8px"><i style="width: 74%; background: var(--accent)"></i></div><span class="sm num" style="width: 64px; text-align: right">$148K</span></div>
+<div class="row" style="gap: 12px"><span class="av c2">LF</span><span class="sm md" style="width: 110px">Lena Fischer</span><div class="bar grow" style="height: 8px"><i style="width: 61%; background: var(--accent)"></i></div><span class="sm num" style="width: 64px; text-align: right">$122K</span></div>
+<div class="row" style="gap: 12px"><span class="av c7">AT</span><span class="sm md" style="width: 110px">Aiko Tanaka</span><div class="bar grow" style="height: 8px"><i style="width: 52%; background: var(--accent)"></i></div><span class="sm num" style="width: 64px; text-align: right">$104K</span></div>
+<div class="row" style="gap: 12px"><span class="av c4">MR</span><span class="sm md" style="width: 110px">Mateo Ruiz</span><div class="bar grow" style="height: 8px"><i style="width: 37%; background: var(--accent)"></i></div><span class="sm num" style="width: 64px; text-align: right">$74K</span></div>
+</div>
+</section>
+</div>
+</main>
+
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"theme":{"editor":"enum","options":["light","dark"],"default":"light"},"$preview":{"width":1440,"height":1680}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const t = this.props.theme === 'dark' ? 'dark' : 'light';
+    return { themeName: t, themeClass: t === 'dark' ? 'dark' : '' };
+  }
+}
+</script>
+</body>
+</html>

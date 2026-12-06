@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Settings — Data & storage — Keel</title>
+<link rel="stylesheet" href="./keel.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>body{margin:0}</style>
+</helmet>
+<div class="kl app {{themeClass}}" style="min-height: 1320px">
+<dc-import name="Sidebar" theme="{{themeName}}" active="settings" hint-size="240px,1320px"></dc-import>
+<div class="panel">
+<header class="top">
+<button class="icb" aria-label="Toggle sidebar"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h18v18H3zM9 3v18"/></svg></button>
+<div class="crumb"><span>Settings</span><span class="sep">/</span><b>Data management</b></div>
+<div class="grow"></div>
+<div class="search"><svg class="i s14" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 19a8 8 0 1 0 0-16 8 8 0 0 0 0 16zM21 21l-4.3-4.3"/></svg><span class="grow">Search or jump to…</span><span class="kbd">⌘</span><span class="kbd">K</span></div>
+<button class="icb" aria-label="Switch theme"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+<button class="icb" aria-label="Notifications"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 9 3 9H3s3-2 3-9M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg><span class="dot-n"></span></button>
+</header>
+<main style="display: grid; grid-template-columns: 232px minmax(0, 1fr); flex: 1">
+<aside style="border-right: 1px solid var(--line); padding: 20px 12px; display: flex; flex-direction: column; gap: 2px">
+<h2 style="padding: 0 10px 12px">Settings</h2>
+<p class="cap" style="padding: 8px 10px 4px">Account</p>
+<a class="row m2" style="height: 32px; padding: 0 10px; border-radius: 8px; font-size: 13px"><svg class="i s14" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 21a8 8 0 0 0-16 0M12 13a5 5 0 1 0 0-10 5 5 0 0 0 0 10z"/></svg>Profile</a>
+<a class="row m2" style="height: 32px; padding: 0 10px; border-radius: 8px; font-size: 13px"><svg class="i s14" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zM22 6l-10 7L2 6"/></svg>Email &amp; calendar</a>
+<a class="row m2" style="height: 32px; padding: 0 10px; border-radius: 8px; font-size: 13px"><svg class="i s14" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 9 3 9H3s3-2 3-9M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg>Notifications</a>
+<p class="cap" style="padding: 16px 10px 4px">Workspace</p>
+<a class="row m2" style="height: 32px; padding: 0 10px; border-radius: 8px; font-size: 13px"><svg class="i s14" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>General</a>
+<a class="row m2" style="height: 32px; padding: 0 10px; border-radius: 8px; font-size: 13px"><svg class="i s14" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21a6 6 0 0 0-12 0M10 13a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM22 21a6 6 0 0 0-4-5.6M16 5.1a4 4 0 0 1 0 7.8"/></svg>Members &amp; teams<span class="grow"></span><span class="xs m3 num">24</span></a>
+<a class="row m2" style="height: 32px; padding: 0 10px; border-radius: 8px; font-size: 13px"><svg class="i s14" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h4v16H4zM10 4h4v10h-4zM16 4h4v6h-4z"/></svg>Pipelines &amp; stages</a>
+<a class="row m2" style="height: 32px; padding: 0 10px; border-radius: 8px; font-size: 13px"><svg class="i s14" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>Objects &amp; fields</a>
+<a class="row m2" style="height: 32px; padding: 0 10px; border-radius: 8px; font-size: 13px"><svg class="i s14" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1v22M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>Billing &amp; plan</a>
+<a class="row m2" style="height: 32px; padding: 0 10px; border-radius: 8px; font-size: 13px"><svg class="i s14" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Security</a>
+<a class="row" style="height: 32px; padding: 0 10px; border-radius: 8px; font-size: 13px; background: var(--hover); font-weight: 500"><svg class="i s14" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8c4.97 0 9-1.34 9-3s-4.03-3-9-3-9 1.34-9 3 4.03 3 9 3zM3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5M3 12c0 1.66 4 3 9 3s9-1.34 9-3"/></svg>Data management</a>
+<p class="cap" style="padding: 16px 10px 4px">Developers</p>
+<a class="row m2" style="height: 32px; padding: 0 10px; border-radius: 8px; font-size: 13px"><svg class="i s14" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L3 14h9l-1 8 10-12h-9z"/></svg>Integrations<span class="grow"></span><span class="xs m3 num">11</span></a>
+<a class="row m2" style="height: 32px; padding: 0 10px; border-radius: 8px; font-size: 13px"><svg class="i s14" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 7a2 2 0 1 1 0 .01M21 2l-9.6 9.6M15.5 7.5L19 4M7.5 21a5.5 5.5 0 1 0 0-11 5.5 5.5 0 0 0 0 11z"/></svg>API keys &amp; webhooks</a>
+</aside>
+<section class="body" style="gap: 20px; max-width: 1000px">
+<div class="phead">
+<div><h1>Data management</h1><p class="m2" style="margin-top: 4px">Imports, exports, duplicates, storage and retention for the Loomhaus workspace.</p></div>
+<button class="btn btn-pri"><svg class="i s14" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L3 14h9l-1 8 10-12h-9z"/></svg>Upgrade storage</button>
+</div>
+<div class="tabs"><span>Imports</span><span>Exports</span><span>Duplicates <span class="ct num">38</span></span><span class="on">Storage</span><span>Recycle bin</span><span>Audit log</span></div>
+
+<section class="card" style="padding: 18px 20px">
+<div class="row sp" style="align-items: flex-start">
+<div><h2>Storage used</h2><p class="sm m3" style="margin-top: 2px">Growth plan includes 20 GB. Need more? Add 50 GB for $20 a month.</p></div>
+<div style="text-align: right"><p><span class="big num">18.8</span> <span class="m2">/ 20 GB</span></p><span class="tag a"><i></i>94% · about 3 weeks left at current growth</span></div>
+</div>
+<div class="sbar" style="height: 12px; margin-top: 18px"><i style="flex: 7.4; background: var(--m1)"></i><i style="flex: 4.6; background: var(--m2)"></i><i style="flex: 3.9; background: var(--m3)"></i><i style="flex: 1.3; background: var(--m4)"></i><i style="flex: 0.9; background: var(--m5)"></i><i style="flex: 0.7; background: var(--m6)"></i><i style="flex: 1.2; background: var(--hover); border: 1px dashed var(--line-2)"></i></div>
+<div class="row wrap" style="gap: 18px; margin-top: 14px">
+<span class="lg"><i style="background: var(--m1)"></i>Email attachments <b class="num" style="color: var(--ink); font-weight: 500">7.4 GB</b></span>
+<span class="lg"><i style="background: var(--m2)"></i>Files &amp; docs <b class="num" style="color: var(--ink); font-weight: 500">4.6 GB</b></span>
+<span class="lg"><i style="background: var(--m3)"></i>Call recordings <b class="num" style="color: var(--ink); font-weight: 500">3.9 GB</b></span>
+<span class="lg"><i style="background: var(--m4)"></i>Contacts &amp; companies <b class="num" style="color: var(--ink); font-weight: 500">1.3 GB</b></span>
+<span class="lg"><i style="background: var(--m5)"></i>Deals &amp; activity <b class="num" style="color: var(--ink); font-weight: 500">0.9 GB</b></span>
+<span class="lg"><i style="background: var(--m6)"></i>Other <b class="num" style="color: var(--ink); font-weight: 500">0.7 GB</b></span>
+</div>
+</section>
+
+<div class="ai row" style="padding: 14px 16px; gap: 14px">
+<span class="aimark" style="width: 32px; height: 32px; border-radius: 9px"><svg class="i s16" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9zM19 3v4M21 5h-4"/></svg></span>
+<div class="grow"><p class="md">Free up 6.2 GB without losing anything important</p><p class="sm m2">2.8 GB of duplicate attachments, 2.1 GB of recordings older than 18 months, and 1.3 GB already in the recycle bin.</p></div>
+<button class="btn btn-sec">Review clean-up</button>
+</div>
+
+<section class="card" style="overflow: hidden">
+<div class="card-h" style="padding-bottom: 12px"><h2>Storage by module</h2><button class="btn btn-ghost sm"><svg class="i s14" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>Export CSV</button></div>
+<table class="tbl">
+<thead><tr><th>Module</th><th class="r">Size</th><th class="r">Items</th><th style="width: 220px">Share of total</th><th class="r">30-day growth</th><th></th></tr></thead>
+<tbody>
+<tr><td><div class="row"><span class="fic" style="width: 26px; height: 26px; color: var(--m1)"><svg class="i s14" viewBox="0 0 24 24" aria-hidden="true"><path d="M21.4 11.1l-9.2 9.2a6 6 0 0 1-8.5-8.5l9.2-9.2a4 4 0 0 1 5.7 5.7l-9.2 9.2a2 2 0 0 1-2.8-2.8l8.5-8.5"/></svg></span><span class="md">Email attachments</span></div></td><td class="r num md">7.4 GB</td><td class="r num m2">48,210</td><td><div class="row"><div class="bar grow"><i style="width: 39%; background: var(--m1)"></i></div><span class="xs num m2" style="width: 32px; text-align: right">39%</span></div></td><td class="r num neg">+0.6 GB</td><td class="r"><button class="icb" style="width: 28px; height: 28px"><svg class="i s14" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 13a1 1 0 1 0 0-2 1 1 0 0 0 0 2zM19 13a1 1 0 1 0 0-2 1 1 0 0 0 0 2zM5 13a1 1 0 1 0 0-2 1 1 0 0 0 0 2z"/></svg></button></td></tr>
+<tr><td><div class="row"><span class="fic" style="width: 26px; height: 26px; color: var(--m2)"><svg class="i s14" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9zM14 3v6h6"/></svg></span><span class="md">Files &amp; documents</span></div></td><td class="r num md">4.6 GB</td><td class="r num m2">9,842</td><td><div class="row"><div class="bar grow"><i style="width: 24%; background: var(--m2)"></i></div><span class="xs num m2" style="width: 32px; text-align: right">24%</span></div></td><td class="r num m2">+0.3 GB</td><td class="r"><button class="icb" style="width: 28px; height: 28px"><svg class="i s14" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 13a1 1 0 1 0 0-2 1 1 0 0 0 0 2zM19 13a1 1 0 1 0 0-2 1 1 0 0 0 0 2zM5 13a1 1 0 1 0 0-2 1 1 0 0 0 0 2z"/></svg></button></td></tr>
+<tr><td><div class="row"><span class="fic" style="width: 26px; height: 26px; color: var(--m3)"><svg class="i s14" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3zM19 10v2a7 7 0 0 1-14 0v-2M12 19v4"/></svg></span><span class="md">Call recordings</span></div></td><td class="r num md">3.9 GB</td><td class="r num m2">1,316</td><td><div class="row"><div class="bar grow"><i style="width: 21%; background: var(--m3)"></i></div><span class="xs num m2" style="width: 32px; text-align: right">21%</span></div></td><td class="r num neg">+0.5 GB</td><td class="r"><button class="icb" style="width: 28px; height: 28px"><svg class="i s14" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 13a1 1 0 1 0 0-2 1 1 0 0 0 0 2zM19 13a1 1 0 1 0 0-2 1 1 0 0 0 0 2zM5 13a1 1 0 1 0 0-2 1 1 0 0 0 0 2z"/></svg></button></td></tr>
+<tr><td><div class="row"><span class="fic" style="width: 26px; height: 26px; color: var(--m4)"><svg class="i s14" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21a6 6 0 0 0-12 0M10 13a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM22 21a6 6 0 0 0-4-5.6M16 5.1a4 4 0 0 1 0 7.8"/></svg></span><span class="md">Contacts &amp; companies</span></div></td><td class="r num md">1.3 GB</td><td class="r num m2">3,030</td><td><div class="row"><div class="bar grow"><i style="width: 7%; background: var(--m4)"></i></div><span class="xs num m2" style="width: 32px; text-align: right">7%</span></div></td><td class="r num m2">+0.1 GB</td><td class="r"><button class="icb" style="width: 28px; height: 28px"><svg class="i s14" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 13a1 1 0 1 0 0-2 1 1 0 0 0 0 2zM19 13a1 1 0 1 0 0-2 1 1 0 0 0 0 2zM5 13a1 1 0 1 0 0-2 1 1 0 0 0 0 2z"/></svg></button></td></tr>
+<tr><td><div class="row"><span class="fic" style="width: 26px; height: 26px; color: var(--m5)"><svg class="i s14" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h4v16H4zM10 4h4v10h-4zM16 4h4v6h-4z"/></svg></span><span class="md">Deals &amp; activity</span></div></td><td class="r num md">0.9 GB</td><td class="r num m2">22,604</td><td><div class="row"><div class="bar grow"><i style="width: 5%; background: var(--m5)"></i></div><span class="xs num m2" style="width: 32px; text-align: right">5%</span></div></td><td class="r num m2">+0.1 GB</td><td class="r"><button class="icb" style="width: 28px; height: 28px"><svg class="i s14" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 13a1 1 0 1 0 0-2 1 1 0 0 0 0 2zM19 13a1 1 0 1 0 0-2 1 1 0 0 0 0 2zM5 13a1 1 0 1 0 0-2 1 1 0 0 0 0 2z"/></svg></button></td></tr>
+<tr><td><div class="row"><span class="fic" style="width: 26px; height: 26px; color: var(--m6)"><svg class="i s14" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg></span><span class="md">Other</span></div></td><td class="r num md">0.7 GB</td><td class="r num m2">—</td><td><div class="row"><div class="bar grow"><i style="width: 4%; background: var(--m6)"></i></div><span class="xs num m2" style="width: 32px; text-align: right">4%</span></div></td><td class="r num m2">0.0 GB</td><td class="r"><button class="icb" style="width: 28px; height: 28px"><svg class="i s14" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 13a1 1 0 1 0 0-2 1 1 0 0 0 0 2zM19 13a1 1 0 1 0 0-2 1 1 0 0 0 0 2zM5 13a1 1 0 1 0 0-2 1 1 0 0 0 0 2z"/></svg></button></td></tr>
+</tbody>
+</table>
+</section>
+
+<section class="card">
+<div class="card-h"><div><h2>Retention policies</h2><p class="sm m3">Applied nightly at 02:00 UTC. Changes are logged in the audit log.</p></div></div>
+<div class="card-b col" style="gap: 0; padding-top: 6px">
+<div class="row" style="gap: 14px; padding: 14px 0; border-bottom: 1px solid var(--line)"><span class="fic r"><svg class="i s14" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"/></svg></span><div class="grow"><p class="sm md">Recycle bin</p><p class="xs m3">Permanently delete records 30 days after they’re deleted</p></div><span class="chip sol">30 days<svg class="i s12" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span><span class="sw on"></span></div>
+<div class="row" style="gap: 14px; padding: 14px 0; border-bottom: 1px solid var(--line)"><span class="fic v"><svg class="i s14" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3zM19 10v2a7 7 0 0 1-14 0v-2M12 19v4"/></svg></span><div class="grow"><p class="sm md">Call recordings</p><p class="xs m3">Keep transcripts and AI summaries; delete audio after the period</p></div><span class="chip sol">18 months<svg class="i s12" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span><span class="sw on"></span></div>
+<div class="row" style="gap: 14px; padding: 14px 0; border-bottom: 1px solid var(--line)"><span class="fic bl"><svg class="i s14" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zM22 6l-10 7L2 6"/></svg></span><div class="grow"><p class="sm md">Email attachments</p><p class="xs m3">Archive attachments on closed deals to cold storage</p></div><span class="chip sol">After 12 months<svg class="i s12" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span><span class="sw"></span></div>
+<div class="row" style="gap: 14px; padding: 14px 0"><span class="fic"><svg class="i s14" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></span><div class="grow"><p class="sm md">GDPR erasure requests</p><p class="xs m3">Delete a contact and all linked activity within 72 hours of a request</p></div><span class="tag g"><i></i>Always on</span></div>
+</div>
+</section>
+</section>
+</main>
+
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"theme":{"editor":"enum","options":["light","dark"],"default":"light"},"$preview":{"width":1440,"height":1320}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const t = this.props.theme === 'dark' ? 'dark' : 'light';
+    return { themeName: t, themeClass: t === 'dark' ? 'dark' : '' };
+  }
+}
+</script>
+</body>
+</html>

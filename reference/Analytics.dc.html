@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Analytics — Keel</title>
+<link rel="stylesheet" href="./keel.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>body{margin:0}</style>
+</helmet>
+<div class="kl app {{themeClass}}" style="min-height: 1440px">
+<dc-import name="Sidebar" theme="{{themeName}}" active="analytics" hint-size="240px,1440px"></dc-import>
+<div class="panel">
+<header class="top">
+<button class="icb" aria-label="Toggle sidebar"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h18v18H3zM9 3v18"/></svg></button>
+<div class="crumb"><span>Insight</span><span class="sep">/</span><b>Analytics</b></div>
+<div class="grow"></div>
+<div class="search"><svg class="i s14" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 19a8 8 0 1 0 0-16 8 8 0 0 0 0 16zM21 21l-4.3-4.3"/></svg><span class="grow">Search or jump to…</span><span class="kbd">⌘</span><span class="kbd">K</span></div>
+<button class="icb" aria-label="Switch theme"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+<button class="icb" aria-label="Notifications"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 9 3 9H3s3-2 3-9M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg><span class="dot-n"></span></button>
+</header>
+<main class="body">
+<div class="phead">
+<div><h1>Analytics</h1><p class="m2" style="margin-top: 4px">Revenue, conversion and team performance for New business.</p></div>
+<div class="row wrap"><span class="chip sol"><svg class="i s12" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 2v4M16 2v4M3 9h18M5 4h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/></svg><b>Jan 1 – Dec 6, 2026</b><svg class="i s12" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span><span class="chip sol"><span class="m3">Compare</span><b>Previous year</b><svg class="i s12" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span><button class="btn btn-sec"><svg class="i s14" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>Export</button><button class="btn btn-pri"><svg class="i s14" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>New report</button></div>
+</div>
+<div class="tabs"><span class="on">Overview</span><span>Revenue</span><span>Pipeline</span><span>Activity</span><span>Team</span><span>Saved reports <span class="ct num">12</span></span></div>
+<section class="kpis">
+<div><p class="lbl">Revenue closed, year to date</p><p class="big num" style="margin-top: 6px">$2.96M</p><p class="sm" style="margin-top: 2px"><span class="delta pos"><svg class="i s12" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>28.4%</span> <span class="m3">vs 2025</span></p></div>
+<div><p class="lbl">Average deal size</p><p class="big num" style="margin-top: 6px">$43,700</p><p class="sm" style="margin-top: 2px"><span class="delta pos"><svg class="i s12" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>9.1%</span> <span class="m3">vs 2025</span></p></div>
+<div><p class="lbl">Win rate</p><p class="big num" style="margin-top: 6px">31.2%</p><p class="sm" style="margin-top: 2px"><span class="delta pos"><svg class="i s12" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>3.1 pts</span> <span class="m3">vs 2025</span></p></div>
+<div><p class="lbl">Pipeline coverage, Q1</p><p class="big num" style="margin-top: 6px">3.2×</p><p class="sm" style="margin-top: 2px"><span class="delta neg"><svg class="i s12" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg>0.3×</span> <span class="m3">target is 3.5×</span></p></div>
+</section>
+<div style="display: grid; grid-template-columns: minmax(0, 1.75fr) minmax(0, 1fr); gap: 16px">
+<section class="card">
+<div class="card-h"><div><h2>Revenue by month</h2><p class="sm m3">Closed won, 2026 vs 2025</p></div><div class="row"><span class="lg"><i style="background: var(--accent)"></i>2026</span><span class="lg"><i style="background: var(--ink-4)"></i>2025</span><div class="seg" style="margin-left: 8px"><span class="on">Monthly</span><span>Cumulative</span></div></div></div>
+<div class="card-b"><svg viewBox="0 0 760 260" width="100%" role="img" aria-label="chart" style="display:block"><line class="grid-l" x1="48" x2="748" y1="228.0" y2="228.0"/><text class="ax" x="38" y="232.0" text-anchor="end">$0K</text><line class="grid-l" x1="48" x2="748" y1="156.0" y2="156.0"/><text class="ax" x="38" y="160.0" text-anchor="end">$120K</text><line class="grid-l" x1="48" x2="748" y1="84.0" y2="84.0"/><text class="ax" x="38" y="88.0" text-anchor="end">$240K</text><line class="grid-l" x1="48" x2="748" y1="12.0" y2="12.0"/><text class="ax" x="38" y="16.0" text-anchor="end">$360K</text><text class="ax" x="48.0" y="254" text-anchor="middle">Jan</text><text class="ax" x="111.6" y="254" text-anchor="middle">Feb</text><text class="ax" x="175.3" y="254" text-anchor="middle">Mar</text><text class="ax" x="238.9" y="254" text-anchor="middle">Apr</text><text class="ax" x="302.5" y="254" text-anchor="middle">May</text><text class="ax" x="366.2" y="254" text-anchor="middle">Jun</text><text class="ax" x="429.8" y="254" text-anchor="middle">Jul</text><text class="ax" x="493.5" y="254" text-anchor="middle">Aug</text><text class="ax" x="557.1" y="254" text-anchor="middle">Sep</text><text class="ax" x="620.7" y="254" text-anchor="middle">Oct</text><text class="ax" x="684.4" y="254" text-anchor="middle">Nov</text><text class="ax" x="748.0" y="254" text-anchor="middle">Dec</text><path class="ln-b" d="M48.0,138.0 C79.8,138.0 79.8,133.2 111.6,133.2 C143.5,133.2 143.5,126.0 175.3,126.0 C207.1,126.0 207.1,122.4 238.9,122.4 C270.7,122.4 270.7,119.4 302.5,119.4 C334.4,119.4 334.4,114.0 366.2,114.0 C398.0,114.0 398.0,109.2 429.8,109.2 C461.6,109.2 461.6,105.6 493.5,105.6 C525.3,105.6 525.3,100.8 557.1,100.8 C588.9,100.8 588.9,96.0 620.7,96.0 C652.5,96.0 652.5,89.4 684.4,89.4 C716.2,89.4 716.2,84.0 748.0,84.0"/><defs><linearGradient id="g76012" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="var(--accent)" stop-opacity=".18"/><stop offset="1" stop-color="var(--accent)" stop-opacity="0"/></linearGradient></defs><path d="M48.0,118.8 C79.8,118.8 79.8,110.4 111.6,110.4 C143.5,110.4 143.5,102.0 175.3,102.0 C207.1,102.0 207.1,105.0 238.9,105.0 C270.7,105.0 270.7,89.4 302.5,89.4 C334.4,89.4 334.4,79.2 366.2,79.2 C398.0,79.2 398.0,84.0 429.8,84.0 C461.6,84.0 461.6,70.8 493.5,70.8 C525.3,70.8 525.3,59.4 557.1,59.4 C588.9,59.4 588.9,62.4 620.7,62.4 C652.5,62.4 652.5,45.6 684.4,45.6 C716.2,45.6 716.2,34.8 748.0,34.8 L748.0,228 L48.0,228 Z" fill="url(#g76012)"/><path class="ln-a" d="M48.0,118.8 C79.8,118.8 79.8,110.4 111.6,110.4 C143.5,110.4 143.5,102.0 175.3,102.0 C207.1,102.0 207.1,105.0 238.9,105.0 C270.7,105.0 270.7,89.4 302.5,89.4 C334.4,89.4 334.4,79.2 366.2,79.2 C398.0,79.2 398.0,84.0 429.8,84.0 C461.6,84.0 461.6,70.8 493.5,70.8 C525.3,70.8 525.3,59.4 557.1,59.4 C588.9,59.4 588.9,62.4 620.7,62.4 C652.5,62.4 652.5,45.6 684.4,45.6 C716.2,45.6 716.2,34.8 748.0,34.8"/><circle cx="748.0" cy="34.8" r="4" fill="var(--panel)" stroke="var(--accent)" stroke-width="2"/></svg></div>
+</section>
+<section class="card">
+<div class="card-h"><div><h2>Why we win and lose</h2><p class="sm m3">From 214 closed deals</p></div></div>
+<div class="card-b col" style="gap: 16px">
+<div><p class="cap pos" style="margin-bottom: 8px; color: var(--green)">Won · 67</p>
+<div class="col" style="gap: 8px">
+<div><div class="row sp sm"><span>Ease of use</span><span class="num m2">38%</span></div><div class="bar" style="margin-top: 4px"><i style="width: 38%; background: var(--green)"></i></div></div>
+<div><div class="row sp sm"><span>Real-time collaboration</span><span class="num m2">29%</span></div><div class="bar" style="margin-top: 4px"><i style="width: 29%; background: var(--green)"></i></div></div>
+<div><div class="row sp sm"><span>Integrations</span><span class="num m2">18%</span></div><div class="bar" style="margin-top: 4px"><i style="width: 18%; background: var(--green)"></i></div></div>
+</div></div>
+<div><p class="cap" style="margin-bottom: 8px; color: var(--red)">Lost · 147</p>
+<div class="col" style="gap: 8px">
+<div><div class="row sp sm"><span>Price</span><span class="num m2">34%</span></div><div class="bar" style="margin-top: 4px"><i style="width: 34%; background: var(--red)"></i></div></div>
+<div><div class="row sp sm"><span>No decision / timing</span><span class="num m2">31%</span></div><div class="bar" style="margin-top: 4px"><i style="width: 31%; background: var(--red)"></i></div></div>
+<div><div class="row sp sm"><span>Chose a competitor</span><span class="num m2">22%</span></div><div class="bar" style="margin-top: 4px"><i style="width: 22%; background: var(--red)"></i></div></div>
+</div></div>
+</div>
+</section>
+</div>
+
+<section class="card">
+<div class="card-h"><div><h2>Stage conversion</h2><p class="sm m3">Deals created this year that reached each stage</p></div><span class="tag ac"><svg class="i s12" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9zM19 3v4M21 5h-4"/></svg>Biggest drop: Demo → Proposal</span></div>
+<div class="card-b">
+<div style="display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 0; align-items: end">
+<div class="col" style="gap: 8px; padding-right: 12px"><span class="sm md">Lead</span><span class="big num">1,148</span><div style="height: 120px; border-radius: 8px 8px 0 0; background: var(--m6); opacity: .9"></div></div>
+<div class="col" style="gap: 8px; padding-right: 12px"><div class="row sp"><span class="sm md">Qualified</span><span class="xs m3 num">48%</span></div><span class="big num">551</span><div style="height: 58px; border-radius: 8px 8px 0 0; background: var(--m2)"></div></div>
+<div class="col" style="gap: 8px; padding-right: 12px"><div class="row sp"><span class="sm md">Demo</span><span class="xs m3 num">71%</span></div><span class="big num">391</span><div style="height: 41px; border-radius: 8px 8px 0 0; background: var(--violet)"></div></div>
+<div class="col" style="gap: 8px; padding-right: 12px"><div class="row sp"><span class="sm md">Proposal</span><span class="xs neg num md">52%</span></div><span class="big num">203</span><div style="height: 21px; border-radius: 8px 8px 0 0; background: var(--m4)"></div></div>
+<div class="col" style="gap: 8px; padding-right: 12px"><div class="row sp"><span class="sm md">Negotiation</span><span class="xs m3 num">78%</span></div><span class="big num">158</span><div style="height: 17px; border-radius: 8px 8px 0 0; background: var(--accent)"></div></div>
+<div class="col" style="gap: 8px"><div class="row sp"><span class="sm md">Won</span><span class="xs m3 num">86%</span></div><span class="big num">136</span><div style="height: 14px; border-radius: 8px 8px 0 0; background: var(--green)"></div></div>
+</div>
+<div class="hr"></div>
+<div class="row sp sm" style="padding-top: 12px"><span class="m2">Overall lead → won: <b class="num" style="color: var(--ink)">11.8%</b></span><span class="m2">Median time lead → won: <b class="num" style="color: var(--ink)">38 days</b></span><span class="m2">Deals stuck in Demo &gt; 21 days: <b class="num neg">14</b></span></div>
+</div>
+</section>
+
+<div style="display: grid; grid-template-columns: minmax(0, 1.75fr) minmax(0, 1fr); gap: 16px">
+<section class="card" style="overflow: hidden">
+<div class="card-h" style="padding-bottom: 12px"><div><h2>Team performance</h2><p class="sm m3">Quarter to date</p></div><button class="btn btn-ghost sm">Full report<svg class="i s14" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div>
+<table class="tbl">
+<thead><tr><th>Rep</th><th class="r">Won</th><th class="r">Revenue</th><th class="r">Win rate</th><th class="r">Avg. cycle</th><th style="width: 200px">Quota attainment</th></tr></thead>
+<tbody>
+<tr><td><div class="row"><span class="av c5">RK</span><span class="md">Rhea Kapoor</span></div></td><td class="r num">4</td><td class="r num md">$164,000</td><td class="r num">36%</td><td class="r num">34d</td><td><div class="row"><div class="bar grow" style="height: 8px"><i style="width: 82%; background: var(--accent)"></i></div><span class="xs num m2" style="width: 34px; text-align: right">82%</span></div></td></tr>
+<tr><td><div class="row"><span class="av c3">SO</span><span class="md">Sam Okoro</span></div></td><td class="r num">4</td><td class="r num md">$148,000</td><td class="r num">33%</td><td class="r num">31d</td><td><div class="row"><div class="bar grow" style="height: 8px"><i style="width: 74%; background: var(--accent)"></i></div><span class="xs num m2" style="width: 34px; text-align: right">74%</span></div></td></tr>
+<tr><td><div class="row"><span class="av c2">LF</span><span class="md">Lena Fischer</span></div></td><td class="r num">2</td><td class="r num md">$122,000</td><td class="r num">29%</td><td class="r num">45d</td><td><div class="row"><div class="bar grow" style="height: 8px"><i style="width: 61%; background: var(--accent)"></i></div><span class="xs num m2" style="width: 34px; text-align: right">61%</span></div></td></tr>
+<tr><td><div class="row"><span class="av c7">AT</span><span class="md">Aiko Tanaka</span></div></td><td class="r num">2</td><td class="r num md">$104,000</td><td class="r num">31%</td><td class="r num">37d</td><td><div class="row"><div class="bar grow" style="height: 8px"><i style="width: 52%; background: var(--accent)"></i></div><span class="xs num m2" style="width: 34px; text-align: right">52%</span></div></td></tr>
+<tr><td><div class="row"><span class="av c4">MR</span><span class="md">Mateo Ruiz</span></div></td><td class="r num">2</td><td class="r num md">$74,000</td><td class="r num">22%</td><td class="r num">49d</td><td><div class="row"><div class="bar grow" style="height: 8px"><i style="width: 37%; background: var(--amber)"></i></div><span class="xs num m2" style="width: 34px; text-align: right">37%</span></div></td></tr>
+</tbody>
+</table>
+</section>
+<section class="card">
+<div class="card-h"><div><h2>Where deals come from</h2><p class="sm m3">New deals by source, 2026</p></div></div>
+<div class="card-b row" style="gap: 20px; align-items: center">
+<svg width="148" height="148" viewBox="0 0 148 148" aria-hidden="true"><g transform="rotate(-90 74 74)"><circle cx="74" cy="74" r="54" fill="none" stroke="var(--m1)" stroke-width="16" stroke-dasharray="113.4 225.9" stroke-dashoffset="0.0"/><circle cx="74" cy="74" r="54" fill="none" stroke="var(--m2)" stroke-width="16" stroke-dasharray="79.4 259.9" stroke-dashoffset="-115.4"/><circle cx="74" cy="74" r="54" fill="none" stroke="var(--m3)" stroke-width="16" stroke-dasharray="59.1 280.2" stroke-dashoffset="-196.8"/><circle cx="74" cy="74" r="54" fill="none" stroke="var(--m4)" stroke-width="16" stroke-dasharray="45.5 293.8" stroke-dashoffset="-257.9"/><circle cx="74" cy="74" r="54" fill="none" stroke="var(--m5)" stroke-width="16" stroke-dasharray="31.9 307.4" stroke-dashoffset="-305.4"/></g><text x="74" y="72" text-anchor="middle" style="font: 600 20px Inter, sans-serif; fill: var(--ink)">412</text><text x="74" y="90" text-anchor="middle" class="ax">new deals</text></svg>
+<div class="col grow" style="gap: 10px">
+<div class="row sp sm"><span class="lg"><i style="background: var(--m1)"></i>Inbound</span><span class="num md">34%</span></div>
+<div class="row sp sm"><span class="lg"><i style="background: var(--m2)"></i>Outbound</span><span class="num md">24%</span></div>
+<div class="row sp sm"><span class="lg"><i style="background: var(--m3)"></i>Referrals</span><span class="num md">18%</span></div>
+<div class="row sp sm"><span class="lg"><i style="background: var(--m4)"></i>Events</span><span class="num md">14%</span></div>
+<div class="row sp sm"><span class="lg"><i style="background: var(--m5)"></i>Partners</span><span class="num md">10%</span></div>
+</div>
+</div>
+<div style="padding: 0 16px 16px"><div class="well" style="padding: 10px 12px"><p class="xs m2"><b class="md" style="color: var(--ink)">Referrals win 2.1× more often</b> than outbound and close 12 days faster.</p></div></div>
+</section>
+</div>
+</main>
+
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"theme":{"editor":"enum","options":["light","dark"],"default":"light"},"$preview":{"width":1440,"height":1440}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const t = this.props.theme === 'dark' ? 'dark' : 'light';
+    return { themeName: t, themeClass: t === 'dark' ? 'dark' : '' };
+  }
+}
+</script>
+</body>
+</html>

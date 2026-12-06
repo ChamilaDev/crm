@@ -1,0 +1,204 @@
+/* Keel theme for Tailwind v4 + shadcn/ui. Copy to src/index.css.
+   Refined & quiet: neutral greys, one indigo accent, hairlines, inset content panel.
+   Light is default; .dark on <html> switches every token. */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --radius: 0.75rem;              /* 12px cards; panel 14px, buttons 8px */
+
+  --bg: #f4f4f5;                  /* app background behind sidebar + panel */
+  --panel: #ffffff;               /* content panel, cards, popovers */
+  --sunken: #fafafa;              /* table headers, wells, side panels */
+  --hover: #f4f4f6;               /* row + button hover, segmented track */
+  --press: #ececf0;               /* sidebar hover */
+  --line: #ebebee;                /* hairlines */
+  --line-2: #dedee3;              /* input + outline-button borders */
+  --ink: #17171a;
+  --ink-2: #5c5c66;
+  --ink-3: #85858f;
+  --ink-4: #b4b4bc;
+
+  --accent-brand: #5b5bd6;        /* indigo — the only accent */
+  --accent-hover: #4d4dc6;
+  --accent-soft: #efeffd;
+  --accent-line: #d9d9f7;
+  --accent-text: #4646c0;
+  --on-accent: #ffffff;
+
+  --green: #16794f;  --green-bg: #e8f5ee;
+  --amber: #9a5a00;  --amber-bg: #fdf2e1;
+  --red: #c03221;    --red-bg: #fcebe8;
+  --blue: #1f5fbf;   --blue-bg: #e9f0fc;
+  --violet: #6d44c2; --violet-bg: #f1ecfb;
+  --grey: #5c5c66;   --grey-bg: #f0f0f2;
+
+  /* categorical (modules, sources, chart series) */
+  --m1: #6e6ade; --m2: #4c9be0; --m3: #35ad8f; --m4: #e0a23a; --m5: #e06c7c; --m6: #a6a6b0;
+  --chart-1: var(--m1); --chart-2: var(--m2); --chart-3: var(--m3); --chart-4: var(--m4); --chart-5: var(--m5);
+
+  /* avatars */
+  --av-1-bg: #e9e7fb; --av-1-fg: #4a42b8;  --av-2-bg: #e1f0fb; --av-2-fg: #1f6aa6;
+  --av-3-bg: #def4ec; --av-3-fg: #167a5a;  --av-4-bg: #fcefd9; --av-4-fg: #93590a;
+  --av-5-bg: #fbe5e9; --av-5-fg: #b23a52;  --av-6-bg: #ececef; --av-6-fg: #4b4b55;
+  --av-7-bg: #efe6fb; --av-7-fg: #7340b8;  --av-8-bg: #e3f3f6; --av-8-fg: #1b7385;
+
+  --shadow-xs: 0 1px 2px rgb(23 23 26 / 0.05);
+  --shadow-pop: 0 12px 32px -8px rgb(23 23 26 / 0.16), 0 2px 6px rgb(23 23 26 / 0.06);
+  --scrim: rgb(23 23 26 / 0.32);
+
+  /* shadcn role mapping */
+  --background: var(--bg);
+  --foreground: var(--ink);
+  --card: var(--panel);
+  --card-foreground: var(--ink);
+  --popover: var(--panel);
+  --popover-foreground: var(--ink);
+  --primary: var(--accent-brand);
+  --primary-foreground: var(--on-accent);
+  --secondary: var(--hover);
+  --secondary-foreground: var(--ink);
+  --muted: var(--hover);
+  --muted-foreground: var(--ink-2);
+  --accent: var(--hover);              /* shadcn's "accent" = hover surface; Keel's brand accent is --accent-brand */
+  --accent-foreground: var(--ink);
+  --destructive: var(--red);
+  --border: var(--line);
+  --input: var(--line-2);
+  --ring: var(--accent-brand);
+  --sidebar: var(--bg);
+  --sidebar-foreground: var(--ink-2);
+  --sidebar-accent: var(--press);
+  --sidebar-accent-foreground: var(--ink);
+  --sidebar-border: var(--line);
+  --sidebar-ring: var(--accent-brand);
+}
+
+.dark {
+  --bg: #09090b;
+  --panel: #121215;
+  --sunken: #0e0e11;
+  --hover: #1a1a1f;
+  --press: #222228;
+  --line: #212127;
+  --line-2: #2c2c33;
+  --ink: #ededf0;
+  --ink-2: #a3a3ad;
+  --ink-3: #73737d;
+  --ink-4: #4a4a52;
+
+  --accent-brand: #7471ee;
+  --accent-hover: #8583f3;
+  --accent-soft: rgb(116 113 238 / 0.14);
+  --accent-line: rgb(116 113 238 / 0.34);
+  --accent-text: #a9a7ff;
+
+  --green: #4fd39a;  --green-bg: rgb(79 211 154 / 0.10);
+  --amber: #f2b552;  --amber-bg: rgb(242 181 82 / 0.10);
+  --red: #ff8577;    --red-bg: rgb(255 133 119 / 0.10);
+  --blue: #79aaff;   --blue-bg: rgb(121 170 255 / 0.10);
+  --violet: #b69cff; --violet-bg: rgb(182 156 255 / 0.11);
+  --grey: #a3a3ad;   --grey-bg: rgb(163 163 173 / 0.10);
+
+  --m1: #8481f0; --m2: #5aa8ec; --m3: #3fc3a0; --m4: #ebb04d; --m5: #ee7e8e; --m6: #5a5a64;
+
+  --av-1-bg: #26244a; --av-1-fg: #b5b2ff;  --av-2-bg: #18304a; --av-2-fg: #8cc3f2;
+  --av-3-bg: #14382d; --av-3-fg: #6fdbb5;  --av-4-bg: #3d2e14; --av-4-fg: #f0c071;
+  --av-5-bg: #40202a; --av-5-fg: #f59aac;  --av-6-bg: #26262c; --av-6-fg: #b4b4bc;
+  --av-7-bg: #33244c; --av-7-fg: #c8a8ff;  --av-8-bg: #153840; --av-8-fg: #78d0e0;
+
+  --shadow-xs: 0 1px 2px rgb(0 0 0 / 0.4);
+  --shadow-pop: 0 16px 40px -8px rgb(0 0 0 / 0.7), 0 0 0 1px #2c2c33;
+  --scrim: rgb(0 0 0 / 0.6);
+}
+
+@theme inline {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+
+  --color-bg: var(--bg);
+  --color-panel: var(--panel);
+  --color-sunken: var(--sunken);
+  --color-hover: var(--hover);
+  --color-press: var(--press);
+  --color-line: var(--line);
+  --color-line-2: var(--line-2);
+  --color-ink: var(--ink);
+  --color-ink-2: var(--ink-2);
+  --color-ink-3: var(--ink-3);
+  --color-ink-4: var(--ink-4);
+  --color-brand: var(--accent-brand);
+  --color-brand-hover: var(--accent-hover);
+  --color-accent-soft: var(--accent-soft);
+  --color-accent-line: var(--accent-line);
+  --color-accent-text: var(--accent-text);
+  --color-on-accent: var(--on-accent);
+  --color-green: var(--green);   --color-green-bg: var(--green-bg);
+  --color-amber: var(--amber);   --color-amber-bg: var(--amber-bg);
+  --color-red: var(--red);       --color-red-bg: var(--red-bg);
+  --color-blue: var(--blue);     --color-blue-bg: var(--blue-bg);
+  --color-violet: var(--violet); --color-violet-bg: var(--violet-bg);
+  --color-grey: var(--grey);     --color-grey-bg: var(--grey-bg);
+  --color-m1: var(--m1); --color-m2: var(--m2); --color-m3: var(--m3); --color-m4: var(--m4); --color-m5: var(--m5); --color-m6: var(--m6);
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1); --color-chart-2: var(--chart-2); --color-chart-3: var(--chart-3); --color-chart-4: var(--chart-4); --color-chart-5: var(--chart-5);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+
+  --radius-sm: 6px;   /* tags */
+  --radius-md: 8px;   /* buttons, inputs */
+  --radius-lg: 12px;  /* cards */
+  --radius-xl: 14px;  /* content panel */
+
+  --shadow-xs: var(--shadow-xs);
+  --shadow-pop: var(--shadow-pop);
+}
+
+@layer base {
+  * { @apply border-line; }
+  html { font-feature-settings: "cv11", "ss01", "ss03"; }
+  body {
+    @apply bg-bg text-ink font-sans antialiased;
+    font-size: 13.5px;
+    line-height: 20px;
+  }
+  h1 { font-size: 22px; line-height: 30px; font-weight: 600; letter-spacing: -0.018em; }
+  h2 { font-size: 15px; line-height: 22px; font-weight: 600; letter-spacing: -0.012em; }
+  h3 { font-size: 13.5px; line-height: 20px; font-weight: 600; }
+  :focus-visible { outline: 2px solid var(--accent-brand); outline-offset: 2px; }
+}
+
+@utility num { font-variant-numeric: tabular-nums; font-feature-settings: "tnum", "cv11"; }
+@utility label-xs { font-size: 11px; line-height: 16px; font-weight: 500; color: var(--ink-3); }
+@utility caps { font-size: 10.5px; line-height: 16px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-3); }
+@utility kpi { font-size: 24px; line-height: 32px; font-weight: 600; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; }
+/* 1px gradient border for AI surfaces */
+@utility ai-border {
+  border: 1px solid transparent;
+  background: linear-gradient(var(--panel), var(--panel)) padding-box, linear-gradient(135deg, var(--accent-line), var(--line) 60%) border-box;
+}
+@utility dot-grid { background-image: radial-gradient(var(--line-2) 1px, transparent 1px); background-size: 20px 20px; }

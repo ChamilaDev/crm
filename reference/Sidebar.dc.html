@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Sidebar — Keel</title>
+<link rel="stylesheet" href="./keel.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>body{margin:0}</style>
+</helmet>
+<div class="kl {{themeClass}}" style="width: 240px; min-height: 100%; background: var(--bg); display: flex">
+<nav class="sb" aria-label="Main" style="min-height: 100%">
+<div class="ws">
+<span class="logo" style="background: var(--accent); width: 26px; height: 26px; border-radius: 7px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7h16l-4.5 7h-7z" fill="#fff"/><path d="M12 14v6" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/></svg></span>
+<div class="grow"><p class="b" style="font-size: 13.5px; line-height: 17px">Loomhaus</p><p class="xs m3">Keel · Growth plan</p></div>
+<svg class="i s14" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 15l5 5 5-5M7 9l5-5 5 5"/></svg>
+</div>
+<div class="row" style="gap: 6px; margin: 6px 0 10px">
+<button class="btn btn-sec grow" style="justify-content: flex-start; padding: 0 10px; color: var(--ink-2)"><svg class="i s14" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>New record<span class="grow"></span><span class="kbd">C</span></button>
+<button class="icb bd" aria-label="Search" style="background: var(--panel)"><svg class="i s14" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 19a8 8 0 1 0 0-16 8 8 0 0 0 0 16zM21 21l-4.3-4.3"/></svg></button>
+</div>
+<a class="ni {{c_home}}" href="Main.dc.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg><span>Home</span></a>
+<a class="ni {{c_inbox}}" href="Inbox.dc.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12h-6l-2 3h-4l-2-3H2M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z"/></svg><span>Inbox</span><span class="n hot">6</span></a>
+<a class="ni {{c_assistant}}" href="Assistant.dc.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9zM19 3v4M21 5h-4"/></svg><span>Keel AI</span></a>
+<div class="sec"><span>Records</span><svg class="i s12" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></div>
+<a class="ni {{c_contacts}}" href="Contacts.dc.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21a6 6 0 0 0-12 0M10 13a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM22 21a6 6 0 0 0-4-5.6M16 5.1a4 4 0 0 1 0 7.8"/></svg><span>Contacts</span><span class="n">2,418</span></a>
+<a class="ni {{c_companies}}" href="Companies.dc.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16M16 9h2a2 2 0 0 1 2 2v10M2 21h20M8 7h4M8 11h4M8 15h4"/></svg><span>Companies</span><span class="n">612</span></a>
+<a class="ni {{c_deals}}" href="Deals.dc.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h4v16H4zM10 4h4v10h-4zM16 4h4v6h-4z"/></svg><span>Deals</span><span class="n">84</span></a>
+<div class="sec"><span>Work</span><svg class="i s12" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></div>
+<a class="ni {{c_tasks}}" href="Tasks.dc.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 11l3 3 8-8M20 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg><span>Tasks</span><span class="n">9</span></a>
+<a class="ni {{c_meetings}}" href="Meetings.dc.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 2v4M16 2v4M3 9h18M5 4h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/></svg><span>Meetings</span></a>
+<div class="sec"><span>Insight</span><svg class="i s12" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></div>
+<a class="ni {{c_activities}}" href="Activities.dc.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg><span>Activities</span></a>
+<a class="ni {{c_workflows}}" href="Workflows.dc.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3a3 3 0 1 0 0 6 3 3 0 0 0 0-6zM18 15a3 3 0 1 0 0 6 3 3 0 0 0 0-6zM6 9v3a3 3 0 0 0 3 3h6"/></svg><span>Workflows</span></a>
+<a class="ni {{c_analytics}}" href="Analytics.dc.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3v18h18M7 15l4-4 3 3 5-6"/></svg><span>Analytics</span></a>
+<div class="sec"><span>Favourites</span><svg class="i s12" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></div>
+<a class="ni" href="Companies.dc.html"><span class="sq" style="background: var(--m1)"></span><span>Enterprise · Q1 push</span></a>
+<a class="ni" href="Deals.dc.html"><span class="sq" style="background: var(--m3)"></span><span>Renewals due in 60d</span></a>
+<a class="ni" href="Contacts.dc.html"><span class="sq" style="background: var(--m4)"></span><span>Champions to nurture</span></a>
+<div class="grow"></div>
+<a class="ni {{c_settings}}" href="Settings.dc.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg><span>Settings</span></a>
+<a class="ni" href="#"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20zM9.1 9a3 3 0 0 1 5.8 1c0 2-3 3-3 3M12 17h.01"/></svg><span>Help &amp; feedback</span></a>
+<div class="card" style="padding: 12px; margin: 8px 0 8px; box-shadow: var(--shadow)">
+<div class="row sp"><p class="sm b">Storage</p><p class="xs m3 num">18.8 / 20 GB</p></div>
+<div class="bar" style="margin-top: 8px"><i style="width: 94%; background: var(--amber)"></i></div>
+<p class="xs m2" style="margin-top: 8px">You’re at 94%. Clean up or upgrade.</p>
+</div>
+<div class="ws" style="height: 44px">
+<span class="av l c5">RK</span>
+<div class="grow"><p class="sm md">Rhea Kapoor</p><p class="xs m3 ell">rhea@loomhaus.io</p></div>
+<svg class="i s14" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 13a1 1 0 1 0 0-2 1 1 0 0 0 0 2zM19 13a1 1 0 1 0 0-2 1 1 0 0 0 0 2zM5 13a1 1 0 1 0 0-2 1 1 0 0 0 0 2z"/></svg>
+</div>
+</nav>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"theme":{"editor":"enum","options":["light","dark"],"default":"light"},"active":{"editor":"enum","options":["home","inbox","assistant","contacts","companies","deals","tasks","meetings","activities","workflows","analytics","settings"],"default":"home"},"$preview":{"width":240,"height":960}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const t = this.props.theme === 'dark' ? 'dark' : 'light';
+    const a = this.props.active || 'home';
+    const v = { themeClass: t === 'dark' ? 'dark' : '' };
+    ['home','inbox','assistant','contacts','companies','deals','tasks','meetings','activities','workflows','analytics','settings'].forEach(k => { v['c_' + k] = k === a ? 'on' : ''; });
+    return v;
+  }
+}
+</script>
+</body>
+</html>

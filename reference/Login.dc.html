@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Sign in — Keel</title>
+<link rel="stylesheet" href="./keel.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>body{margin:0}</style>
+</helmet>
+<div class="kl {{themeClass}}" style="min-height: 900px; position: relative">
+<div style="display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); min-height: 900px; background: var(--bg)">
+<section style="display: flex; flex-direction: column; padding: 32px 40px; background: var(--panel); border-right: 1px solid var(--line)">
+<div class="row" style="gap: 10px">
+<span class="logo" style="background: var(--accent); width: 28px; height: 28px; border-radius: 8px"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7h16l-4.5 7h-7z" fill="#fff"/><path d="M12 14v6" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/></svg></span>
+<span style="font-size: 17px; font-weight: 600; letter-spacing: -.02em">Keel</span>
+<span class="grow"></span>
+<span class="sm m3">New to Keel?</span><a class="sm md acc" href="#">Start free trial</a>
+</div>
+<div style="flex: 1; display: flex; align-items: center; justify-content: center">
+<div style="width: 100%; max-width: 380px">
+<h1 style="font-size: 26px; line-height: 34px">Welcome back</h1>
+<p class="m2" style="margin-top: 6px">Sign in to your workspace, or explore a demo with sample data.</p>
+
+<a href="Main.dc.html" class="card" style="display: flex; align-items: center; gap: 12px; padding: 14px; margin-top: 28px; border-color: var(--accent-line); background: var(--accent-soft)">
+<span class="aimark" style="width: 36px; height: 36px; border-radius: 10px"><svg class="i s16" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4l14 8-14 8z"/></svg></span>
+<div class="grow"><p class="md">Explore the demo workspace</p><p class="xs m2">Loomhaus · 2,418 contacts · 84 open deals · no sign-up</p></div>
+<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+</a>
+
+<div class="row" style="gap: 12px; margin: 22px 0"><div class="hr grow"></div><span class="xs m3">or sign in with</span><div class="hr grow"></div></div>
+<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px">
+<button class="btn btn-sec" style="height: 38px"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M21.6 12.2c0-.7-.1-1.4-.2-2H12v3.8h5.4a4.6 4.6 0 0 1-2 3v2.5h3.2c1.9-1.7 3-4.3 3-7.3z" fill="#4285F4"/><path d="M12 22c2.7 0 5-.9 6.6-2.4l-3.2-2.5c-.9.6-2 1-3.4 1-2.6 0-4.8-1.8-5.6-4.1H3.1v2.6A10 10 0 0 0 12 22z" fill="#34A853"/><path d="M6.4 14a6 6 0 0 1 0-3.9V7.5H3.1a10 10 0 0 0 0 9z" fill="#FBBC05"/><path d="M12 5.9c1.5 0 2.8.5 3.8 1.5l2.9-2.9A10 10 0 0 0 3.1 7.5L6.4 10C7.2 7.7 9.4 5.9 12 5.9z" fill="#EA4335"/></svg>Google</button>
+<button class="btn btn-sec" style="height: 38px"><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 2h9.5v9.5H2z" fill="#F25022"/><path d="M12.5 2H22v9.5h-9.5z" fill="#7FBA00"/><path d="M2 12.5h9.5V22H2z" fill="#00A4EF"/><path d="M12.5 12.5H22V22h-9.5z" fill="#FFB900"/></svg>Microsoft</button>
+</div>
+<div class="col" style="gap: 14px; margin-top: 20px">
+<label class="col" style="gap: 6px"><span class="sm md">Work email</span><span class="inp focus">rhea@loomhaus.io</span></label>
+<label class="col" style="gap: 6px"><span class="row sp"><span class="sm md">Password</span><a class="xs acc md" href="#">Forgot?</a></span><span class="inp" style="letter-spacing: .2em">••••••••••••<span class="grow"></span><span class="m3" style="letter-spacing: 0"><svg class="i s14" viewBox="0 0 24 24" aria-hidden="true"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8S1 12 1 12zM12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6z"/></svg></span></span></label>
+<label class="row sm m2" style="gap: 8px"><span class="cb on"><svg class="i s12" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span>Keep me signed in for 30 days</label>
+<a class="btn btn-pri" href="Main.dc.html" style="height: 40px; font-size: 14px">Sign in</a>
+<button class="btn btn-ghost" style="height: 36px"><svg class="i s14" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 7a2 2 0 1 1 0 .01M21 2l-9.6 9.6M15.5 7.5L19 4M7.5 21a5.5 5.5 0 1 0 0-11 5.5 5.5 0 0 0 0 11z"/></svg>Sign in with SSO</button>
+</div>
+</div>
+</div>
+<div class="row sp xs m3"><span>© 2026 Keel Labs</span><span class="row" style="gap: 16px"><a href="#">Privacy</a><a href="#">Terms</a><a href="#">Status · <span class="pos">All systems normal</span></a></span></div>
+</section>
+
+<section style="position: relative; overflow: hidden; display: flex; flex-direction: column; justify-content: center; padding: 56px 64px; background: var(--bg)">
+<div style="position: absolute; inset: 0; background-image: radial-gradient(var(--line-2) 1px, transparent 1px); background-size: 22px 22px; opacity: .7"></div>
+<div style="position: relative; max-width: 560px">
+<span class="tag o" style="background: var(--panel)"><svg class="i s12" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9zM19 3v4M21 5h-4"/></svg>New · Keel AI writes your follow-ups</span>
+<h2 style="font-size: 34px; line-height: 42px; letter-spacing: -.03em; margin-top: 18px">The CRM that tells you<br><span class="m3">what to do next.</span></h2>
+<p class="m2" style="margin-top: 14px; font-size: 15px; line-height: 24px; max-width: 460px">Every email, call and meeting lands on the right record automatically. Keel spots the deals going quiet before your forecast does.</p>
+
+<div class="card" style="margin-top: 36px; padding: 16px; box-shadow: var(--shadow-pop)">
+<div class="row sp"><div class="row"><span class="logo" style="background: #0f9f6e">B</span><div><p class="sm md">Enterprise rollout</p><p class="xs m3">Brightwell Health</p></div></div><span class="tag ac"><i></i>Negotiation</span></div>
+<div class="row sp" style="margin-top: 14px"><span class="big num" style="font-size: 22px">$186,000</span><div class="stack"><span class="av c5">RK</span><span class="av c1">DO</span><span class="av c3">SO</span></div></div>
+<div class="sbar" style="margin-top: 12px; height: 6px"><i style="flex: 1; background: var(--accent)"></i><i style="flex: 1; background: var(--accent)"></i><i style="flex: 1; background: var(--accent)"></i><i style="flex: 1; background: var(--accent)"></i><i style="flex: 1; background: var(--line-2)"></i></div>
+<div class="row ai" style="margin-top: 14px; padding: 10px 12px; gap: 10px"><span class="aimark" style="width: 20px; height: 20px; border-radius: 6px"><svg class="i s12" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9zM19 3v4M21 5h-4"/></svg></span><p class="sm grow">No reply in 9 days. <span class="m2">Suggest: book a 15-min call with legal.</span></p></div>
+</div>
+<div class="row" style="gap: 28px; margin-top: 32px">
+<div><p class="big num">4,200+</p><p class="sm m3">sales teams</p></div>
+<div><p class="big num">6 hrs</p><p class="sm m3">saved per rep, weekly</p></div>
+<div><p class="big num">SOC 2</p><p class="sm m3">Type II &amp; GDPR</p></div>
+</div>
+</div>
+</section>
+</div>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"theme":{"editor":"enum","options":["light","dark"],"default":"light"},"$preview":{"width":1440,"height":900}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const t = this.props.theme === 'dark' ? 'dark' : 'light';
+    return { themeName: t, themeClass: t === 'dark' ? 'dark' : '' };
+  }
+}
+</script>
+</body>
+</html>
