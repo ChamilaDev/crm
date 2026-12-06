@@ -119,6 +119,7 @@ function ChartTooltipContent({
   className,
   indicator = "dot",
   hideLabel = false,
+  valueFormatter,
   hideIndicator = false,
   label,
   labelFormatter,
@@ -130,6 +131,8 @@ function ChartTooltipContent({
 }: React.ComponentProps<typeof RechartsPrimitive.Tooltip> &
   React.ComponentProps<"div"> & {
     hideLabel?: boolean
+    /** Formats each value (e.g. compact USD). */
+    valueFormatter?: (value: number) => string
     hideIndicator?: boolean
     indicator?: "line" | "dot" | "dashed"
     nameKey?: string
@@ -250,9 +253,9 @@ function ChartTooltipContent({
                         </span>
                       </div>
                       {item.value != null && (
-                        <span className="font-mono font-medium text-foreground tabular-nums">
+                        <span className="num font-medium text-ink">
                           {typeof item.value === "number"
-                            ? item.value.toLocaleString()
+                            ? (valueFormatter ? valueFormatter(item.value) : item.value.toLocaleString())
                             : String(item.value)}
                         </span>
                       )}

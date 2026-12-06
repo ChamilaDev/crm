@@ -38,7 +38,9 @@ export const toneVar: Record<Tone, string> = {
 };
 
 export type Stage = "Lead" | "Qualified" | "Demo" | "Proposal" | "Negotiation" | "Won" | "Lost";
-export const stages: Stage[] = ["Lead", "Qualified", "Demo", "Proposal", "Negotiation"];
+/** Stages on the open pipeline board (Won and Lost are closed). */
+export type OpenStage = Exclude<Stage, "Won" | "Lost">;
+export const stages: OpenStage[] = ["Lead", "Qualified", "Demo", "Proposal", "Negotiation"];
 export const stageProbability: Record<Stage, number> = { Lead: 10, Qualified: 25, Demo: 40, Proposal: 60, Negotiation: 80, Won: 100, Lost: 0 };
 /** CSS colour (token) for the stage dot / bar. */
 export const stageColor: Record<Stage, string> = {
