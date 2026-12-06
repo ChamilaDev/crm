@@ -70,8 +70,8 @@ export const statusTone: Record<string, Tone> = {
   Strong: "green", Selected: "accent", "Always on": "green",
 };
 
-/** "Quiet 9d"-style flags: amber under 10 days, red from 10. */
-export const quietTone = (days: number): Tone => (days >= 10 ? "red" : "amber");
+/** "Quiet 9d"-style flags: amber under 9 days, red from 9 (matches the Home and Deals designs). */
+export const quietTone = (days: number): Tone => (days >= 9 ? "red" : "amber");
 
 export const toneFor = (label: string): Tone => statusTone[label] ?? "grey";
 
