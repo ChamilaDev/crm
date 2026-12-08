@@ -4,6 +4,7 @@ import {
   Users, Workflow, type LucideIcon,
 } from "lucide-react"
 import { contacts, me, workflow, workspace } from "@/data/mock-data"
+import { sectionLabel } from "@/features/settings/sections"
 
 export type NavSection = "Records" | "Work" | "Insight"
 
@@ -61,7 +62,7 @@ export function breadcrumbFor(pathname: string): string[] {
     case "workflows":
       return second ? ["Insight", "Workflows", workflowCrumb(second)] : ["Insight", "Workflows"]
     case "settings":
-      return ["Settings", "Data management"]
+      return ["Settings", sectionLabel(second) ?? "Data management"]
     default: {
       const item = primaryNav.find((n) => n.to === `/${first}`)
       if (!item) return ["Not found"]

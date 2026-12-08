@@ -1,5 +1,5 @@
 import { useState, type FormEvent } from "react"
-import { Link, useNavigate } from "react-router-dom"
+import { Link, useLocation, useNavigate } from "react-router-dom"
 import { ChevronRight, Eye, EyeOff, KeyRound, Sparkles } from "lucide-react"
 import { toast } from "sonner"
 import { Button } from "@/components/ui/button"
@@ -15,6 +15,7 @@ import { demoCredentials, loginStats, providerColors } from "@/data/auth"
 import { companyById, contacts, deals, memberById, workspace } from "@/data/mock-data"
 import { num } from "@/lib/format"
 import { stages } from "@/lib/status"
+import { signIn } from "@/lib/session"
 import { cn } from "@/lib/utils"
 
 const notInDemo = (what: string) => toast(what, { description: "Not available in the demo. Explore the demo workspace instead." })
@@ -89,10 +90,14 @@ export function LoginPage() {
   const [showPassword, setShowPassword] = useState(false)
   const [remember, setRemember] = useState(true)
 
-  // No auth: any sign-in opens the demo workspace.
+  const location = useLocation()
+  const from = (location.state as { from?: string } | null)?.from ?? "/"
+
+  // No auth: any sign-in opens the demo workspace (and remembers that in the browser).
   const onSubmit = (e: FormEvent) => {
     e.preventDefault()
-    navigate("/")
+    signIn(remember)
+    navigate(from, { replace: true })
   }
 
   return (
@@ -115,7 +120,9 @@ export function LoginPage() {
             <p className="mt-1.5 text-ink-2">Sign in to your workspace, or explore a demo with sample data.</p>
 
             <Link
-              to="/"
+              to={from}
+              replace
+              onClick={() => signIn(remember)}
               className="mt-7 flex items-center gap-3 rounded-lg border border-accent-line bg-accent-soft p-3.5 transition-colors hover:border-brand"
             >
               <AiMark className="size-9 rounded-[10px] [&_svg]:size-[18px]" />

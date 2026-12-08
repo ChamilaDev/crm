@@ -1,5 +1,5 @@
 import { useEffect, useState, type ReactNode } from "react"
-import { Link, NavLink, useNavigate } from "react-router-dom"
+import { Link, NavLink, useLocation, useNavigate } from "react-router-dom"
 import {
   Building2, Check, ChevronDown, ChevronsUpDown, CircleHelp, Kanban, LogOut, Monitor, Moon, Plus, Search, SquareCheckBig,
   Sun, User, UserPlus, type LucideIcon,
@@ -16,6 +16,7 @@ import { Kbd } from "@/components/common/Kbd"
 import { Meter } from "@/components/common/Meter"
 import { me, storage, workspace } from "@/data/mock-data"
 import { num } from "@/lib/format"
+import { signOut } from "@/lib/session"
 import { useTheme, type ThemePreference } from "@/lib/theme"
 import { cn } from "@/lib/utils"
 import { favourites, primaryNav, sections, settingsNav, type NavItem, type NavSection } from "./nav"
@@ -69,6 +70,9 @@ const itemOn = "bg-panel text-ink shadow-xs ring-1 ring-line"
 
 function NavRow({ item, rail, onNavigate }: { item: NavItem; rail: boolean; onNavigate?: () => void }) {
   const { to, label, icon: Icon, count, hot } = item
+  const { pathname } = useLocation()
+  // Settings links to Data management but stays active on every /settings page.
+  const section = to.startsWith("/settings") && pathname.startsWith("/settings")
   return (
     <RailTip rail={rail} label={count != null ? `${label} · ${num(count)}` : label}>
       <NavLink
@@ -76,7 +80,7 @@ function NavRow({ item, rail, onNavigate }: { item: NavItem; rail: boolean; onNa
         end={to === "/"}
         onClick={onNavigate}
         aria-label={rail ? label : undefined}
-        className={({ isActive }) => cn(itemBase, rail ? "relative w-9 justify-center self-center" : "px-[9px]", isActive ? itemOn : itemIdle)}
+        className={({ isActive }) => cn(itemBase, rail ? "relative w-9 justify-center self-center" : "px-[9px]", isActive || section ? itemOn : itemIdle)}
       >
         <Icon className="size-4 shrink-0" strokeWidth={1.7} aria-hidden />
         {!rail && <span className="truncate">{label}</span>}
@@ -323,7 +327,7 @@ export function Sidebar({ rail = false, onOpenSearch, onNavigate }: SidebarProps
             </DropdownMenuSubContent>
           </DropdownMenuSub>
           <DropdownMenuSeparator />
-          <DropdownMenuItem onSelect={() => navigate("/login")}>
+          <DropdownMenuItem onSelect={() => { signOut(); navigate("/login") }}>
             <LogOut strokeWidth={1.7} /> Sign out
           </DropdownMenuItem>
         </DropdownMenuContent>
